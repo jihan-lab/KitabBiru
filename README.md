@@ -5,8 +5,6 @@
 
 A mobile e-learning app built with **React Native** and **Firebase**. Learners create an account, set up a profile, browse learning modules and materials, and contact mentors.
 
-Companion landing page: [Web-KitabBiru](https://github.com/jihan-lab/Web-KitabBiru).
-
 ## Status
 
 This is a **prototype** built in November 2022.
